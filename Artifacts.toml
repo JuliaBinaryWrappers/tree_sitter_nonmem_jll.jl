@@ -1,0 +1,160 @@
+[[tree_sitter_nonmem]]
+arch = "aarch64"
+git-tree-sha1 = "3e6a42f4b0a96e4ad9d034e45a5976013853631e"
+os = "macos"
+
+    [[tree_sitter_nonmem.download]]
+    sha256 = "966a668a068524bf5111c2b0fdf2c2d7aecbdf0348ff40b612bf86db439bf584"
+    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_nonmem_jll.jl/releases/download/tree_sitter_nonmem-v0.1.0+0/tree_sitter_nonmem.v0.1.0.aarch64-apple-darwin.tar.gz"
+[[tree_sitter_nonmem]]
+arch = "aarch64"
+git-tree-sha1 = "5e39cbe91fc44c2042e1fdd21cccfaa40848df2a"
+libc = "glibc"
+os = "linux"
+
+    [[tree_sitter_nonmem.download]]
+    sha256 = "6d39804c919916e329710cbf549ff01f16bbda50f37214a35c34a0ea1e6ef4d5"
+    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_nonmem_jll.jl/releases/download/tree_sitter_nonmem-v0.1.0+0/tree_sitter_nonmem.v0.1.0.aarch64-linux-gnu.tar.gz"
+[[tree_sitter_nonmem]]
+arch = "aarch64"
+git-tree-sha1 = "241e41dd0999b0fadc4ccd995dad4063e3aa1327"
+libc = "musl"
+os = "linux"
+
+    [[tree_sitter_nonmem.download]]
+    sha256 = "399d78675cf621232713e7b001e0de9a0bbc50758745eba8726fccc0ef6eceab"
+    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_nonmem_jll.jl/releases/download/tree_sitter_nonmem-v0.1.0+0/tree_sitter_nonmem.v0.1.0.aarch64-linux-musl.tar.gz"
+[[tree_sitter_nonmem]]
+arch = "aarch64"
+git-tree-sha1 = "94eca4f303f38a23783e1569f67d4b86d39cd8a7"
+os = "freebsd"
+
+    [[tree_sitter_nonmem.download]]
+    sha256 = "9c2bf097091c0e71e13a85a744dcd14156a8bbce2245773822e86a801666ea35"
+    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_nonmem_jll.jl/releases/download/tree_sitter_nonmem-v0.1.0+0/tree_sitter_nonmem.v0.1.0.aarch64-unknown-freebsd.tar.gz"
+[[tree_sitter_nonmem]]
+arch = "armv6l"
+call_abi = "eabihf"
+git-tree-sha1 = "4bf4e48ad67e11ed4fc1164c1dea975fbbe22f67"
+libc = "glibc"
+os = "linux"
+
+    [[tree_sitter_nonmem.download]]
+    sha256 = "dd90de06c46b17a7220eaee8395b32dd383b15a02b377c9c6cfc0d1c9a261b98"
+    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_nonmem_jll.jl/releases/download/tree_sitter_nonmem-v0.1.0+0/tree_sitter_nonmem.v0.1.0.armv6l-linux-gnueabihf.tar.gz"
+[[tree_sitter_nonmem]]
+arch = "armv6l"
+call_abi = "eabihf"
+git-tree-sha1 = "ed2fdc53d32e539b6c74073898bbb1d256154e53"
+libc = "musl"
+os = "linux"
+
+    [[tree_sitter_nonmem.download]]
+    sha256 = "55c27430cf97268599e2f025cbe626375255e9db51872ea68254595f0597cc18"
+    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_nonmem_jll.jl/releases/download/tree_sitter_nonmem-v0.1.0+0/tree_sitter_nonmem.v0.1.0.armv6l-linux-musleabihf.tar.gz"
+[[tree_sitter_nonmem]]
+arch = "armv7l"
+call_abi = "eabihf"
+git-tree-sha1 = "2fd8009fdc61b9c993cbcde81ef106947160cea4"
+libc = "glibc"
+os = "linux"
+
+    [[tree_sitter_nonmem.download]]
+    sha256 = "9084f4ec6bec903ee1a8d024ec1b1ae454a0d9cdab2f2155bb1362021cfd1dbe"
+    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_nonmem_jll.jl/releases/download/tree_sitter_nonmem-v0.1.0+0/tree_sitter_nonmem.v0.1.0.armv7l-linux-gnueabihf.tar.gz"
+[[tree_sitter_nonmem]]
+arch = "armv7l"
+call_abi = "eabihf"
+git-tree-sha1 = "2f681152b6710b1a56b018e249a2c5e4000dcd9d"
+libc = "musl"
+os = "linux"
+
+    [[tree_sitter_nonmem.download]]
+    sha256 = "88051403e4763275d881358fa9b123bdf2eb85c66ca0d0fbf66b10465fed15ea"
+    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_nonmem_jll.jl/releases/download/tree_sitter_nonmem-v0.1.0+0/tree_sitter_nonmem.v0.1.0.armv7l-linux-musleabihf.tar.gz"
+[[tree_sitter_nonmem]]
+arch = "i686"
+git-tree-sha1 = "baf220216acd5542e59cde147751c4fd2cb56a3d"
+libc = "glibc"
+os = "linux"
+
+    [[tree_sitter_nonmem.download]]
+    sha256 = "9b14f848980ab20bb721c4df512f1306c06b76691d6f2d08fff1578735d5bb3d"
+    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_nonmem_jll.jl/releases/download/tree_sitter_nonmem-v0.1.0+0/tree_sitter_nonmem.v0.1.0.i686-linux-gnu.tar.gz"
+[[tree_sitter_nonmem]]
+arch = "i686"
+git-tree-sha1 = "4ac2f46e271cfc71fde11bf1ad1439f046706e4e"
+libc = "musl"
+os = "linux"
+
+    [[tree_sitter_nonmem.download]]
+    sha256 = "e60af11b2d6246d435389e9818c12d4deb42e274610684ed59f83af99b2aa6c0"
+    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_nonmem_jll.jl/releases/download/tree_sitter_nonmem-v0.1.0+0/tree_sitter_nonmem.v0.1.0.i686-linux-musl.tar.gz"
+[[tree_sitter_nonmem]]
+arch = "i686"
+git-tree-sha1 = "5e69e3871aa16aa44a5f1cfd1d76862a45706f22"
+os = "windows"
+
+    [[tree_sitter_nonmem.download]]
+    sha256 = "b4bc2d849ba620bff202d973876a4c7461c0a67df2968c1326a2afcab20f3a91"
+    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_nonmem_jll.jl/releases/download/tree_sitter_nonmem-v0.1.0+0/tree_sitter_nonmem.v0.1.0.i686-w64-mingw32.tar.gz"
+[[tree_sitter_nonmem]]
+arch = "powerpc64le"
+git-tree-sha1 = "d9ba9b7e0b4f06a25366270d5fb85a8e887e642d"
+libc = "glibc"
+os = "linux"
+
+    [[tree_sitter_nonmem.download]]
+    sha256 = "8cf627acfb00f7c45ceb6688325589b196686c3cb808d1ca6a822d4f27b98969"
+    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_nonmem_jll.jl/releases/download/tree_sitter_nonmem-v0.1.0+0/tree_sitter_nonmem.v0.1.0.powerpc64le-linux-gnu.tar.gz"
+[[tree_sitter_nonmem]]
+arch = "riscv64"
+git-tree-sha1 = "38adf21301f76b6f3e4e630583e090b03650ea22"
+libc = "glibc"
+os = "linux"
+
+    [[tree_sitter_nonmem.download]]
+    sha256 = "f115bf6a43ecd39e5acd3bca92bf9e569027656716de1721eacf853cf0d527f3"
+    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_nonmem_jll.jl/releases/download/tree_sitter_nonmem-v0.1.0+0/tree_sitter_nonmem.v0.1.0.riscv64-linux-gnu.tar.gz"
+[[tree_sitter_nonmem]]
+arch = "x86_64"
+git-tree-sha1 = "4b923cafd8ae20ef344a768cc14dd6e1a256144b"
+os = "macos"
+
+    [[tree_sitter_nonmem.download]]
+    sha256 = "9595e3002d80c362d582ccd1a0e82566d53b7255ab9432871167e52342e4e1fe"
+    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_nonmem_jll.jl/releases/download/tree_sitter_nonmem-v0.1.0+0/tree_sitter_nonmem.v0.1.0.x86_64-apple-darwin.tar.gz"
+[[tree_sitter_nonmem]]
+arch = "x86_64"
+git-tree-sha1 = "6eeb61a62cc3f2aa21be72b9dafd93286e873e42"
+libc = "glibc"
+os = "linux"
+
+    [[tree_sitter_nonmem.download]]
+    sha256 = "6a588145968275c3e2e224027e12c5a93f47e4e426e90047c3991137720724a9"
+    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_nonmem_jll.jl/releases/download/tree_sitter_nonmem-v0.1.0+0/tree_sitter_nonmem.v0.1.0.x86_64-linux-gnu.tar.gz"
+[[tree_sitter_nonmem]]
+arch = "x86_64"
+git-tree-sha1 = "e5cd5276ac62cfb70c984d8aad35f3f63e761add"
+libc = "musl"
+os = "linux"
+
+    [[tree_sitter_nonmem.download]]
+    sha256 = "6fdb1f9b2d261ecd20287e1070b90d78a3c4f4ea4c0d9e1020e2d167e611ada4"
+    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_nonmem_jll.jl/releases/download/tree_sitter_nonmem-v0.1.0+0/tree_sitter_nonmem.v0.1.0.x86_64-linux-musl.tar.gz"
+[[tree_sitter_nonmem]]
+arch = "x86_64"
+git-tree-sha1 = "2fc6feb7419368d134e1f1916445c8ce86cc3988"
+os = "freebsd"
+
+    [[tree_sitter_nonmem.download]]
+    sha256 = "f0633d0162222a37f068dbfe13aecda788fe90f2e50eef55f69c470d640877d1"
+    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_nonmem_jll.jl/releases/download/tree_sitter_nonmem-v0.1.0+0/tree_sitter_nonmem.v0.1.0.x86_64-unknown-freebsd.tar.gz"
+[[tree_sitter_nonmem]]
+arch = "x86_64"
+git-tree-sha1 = "4918322ab76b4d39434e55f8da9917e146e98c45"
+os = "windows"
+
+    [[tree_sitter_nonmem.download]]
+    sha256 = "570168a16f2d07cea861921c7eb77deaed8c462d3be339e3af910751e9590a06"
+    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_nonmem_jll.jl/releases/download/tree_sitter_nonmem-v0.1.0+0/tree_sitter_nonmem.v0.1.0.x86_64-w64-mingw32.tar.gz"
